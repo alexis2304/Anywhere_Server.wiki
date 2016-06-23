@@ -29,7 +29,7 @@ Permet d'envoyer sa position a un autre joueur.
 ```Csharp
 Manager.Socket.Emit ("SendMyPosition", NameOfPlayer, PlayerPosition);
 ```
-`NameOfPlayer` (string) le nom du joueur qui recevra la notre position. <br />
+`NameOfPlayer` (string) le nom du joueur qui recevra notre position. <br />
 `PlayerPosition` (Vector3) la position a envoyer . <br />
 ## OnFriendDead
 Permet d'afficher un game over sur un joueur.
