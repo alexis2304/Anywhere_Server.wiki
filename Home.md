@@ -1,5 +1,6 @@
 ## Wiki Anywhere Server
 Bienvenue sur le wiki officiel de Anywhere Server
+( pour la version 0.67b )
 
 # Fonction et Description (C#)
 ## Register
